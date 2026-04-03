@@ -1,0 +1,14 @@
+{
+  "name": "family-meal-order-cloudfunctions",
+  "version": "1.0.0",
+  "description": "Cloud Functions for Family Meal Ordering App",
+  "main": "index.js",
+  "dependencies": {
+    "@hw-agconnect/cloudfunctions-server-sdk": "^1.0.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}

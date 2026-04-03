@@ -1,0 +1,6 @@
+{
+  "license": "ISC",
+  "name": "entry",
+  "description": "Entry module for Family Meal Ordering App",
+  "dependencies": {}
+}

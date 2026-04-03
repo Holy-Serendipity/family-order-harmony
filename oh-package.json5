@@ -1,0 +1,8 @@
+{
+  "modelVersion": "6.0.2",
+  "license": "ISC",
+  "devDependencies": {},
+  "name": "family-meal-order",
+  "description": "Family meal ordering app",
+  "dependencies": {}
+}

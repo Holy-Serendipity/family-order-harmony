@@ -1,0 +1,41 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "sign/entry.p7b",
+          "storePassword": "0000001A",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A",
+          "profile": "sign/entry.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "sign/entry.p7b"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "targetSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ],
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Family Meal Order"
+    },
+    {
+      "name": "app_description",
+      "value": "Order meals within your household"
+    },
+    {
+      "name": "module_desc",
+      "value": "Family Meal Ordering App"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Main entry ability"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "FamilyMealOrder"
+    },
+    {
+      "name": "login_title",
+      "value": "Family Meal Ordering"
+    },
+    {
+      "name": "login_subtitle",
+      "value": "Sign in with HarmonyOS Account"
+    },
+    {
+      "name": "menu_title",
+      "value": "Menu"
+    },
+    {
+      "name": "cart_title",
+      "value": "Shopping Cart"
+    },
+    {
+      "name": "order_history_title",
+      "value": "Order History"
+    },
+    {
+      "name": "profile_title",
+      "value": "Profile"
+    },
+    {
+      "name": "admin_title",
+      "value": "Admin"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "app": {
+    "bundleName": "com.example.familymealorder",
+    "vendor": "example",
+    "versionCode": 1000000,
+    "versionName": "1.0.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name",
+    "description": "$string:app_description",
+    "distributedNotificationEnabled": true,
+    "keepAlive": false,
+    "singleton": false,
+    "userDataClearable": false,
+    "multiInstance": false,
+    "deviceType": [
+      "phone",
+      "tablet"
+    ],
+    "apiCompatibleVersion": "6.0.2(22)",
+    "compatibleSdkVersion": "6.0.2(22)",
+    "apiReleaseType": "Release",
+    "apiTargetVersion": "6.0.2(22)",
+    "targetSdkVersion": "6.0.2(22)",
+    "compileSdkVersion": "6.0.2(22)",
+    "compileSdkType": "HarmonyOS",
+    "appEnvironments": [],
+    "bundleType": "app"
+  }
+}
